@@ -75,7 +75,7 @@ export const giveawayJoinHandler = {
                     embeds: [
                         successEmbed(
                             'Successfully! Enter This Giveaway 🎉',
-                            `Good luck! There are now ${participants.length} entry.`
+                            `Good luck! There are now ${participants.length} entrys.`
                         )
                     ],
                     flags: MessageFlags.Ephemeral
