@@ -18,7 +18,7 @@ export default {
     data: new SlashCommandBuilder()
         .setName("jointocreate")
         .setDescription("Manage Join to Create voice channels system.")
-        .setDefaultMemberPermissions(PermissionFlagsBits.ManageGuild)
+        .setDefaultMemberPermissions(null)
         .setDMPermission(false)
         .addSubcommand((subcommand) =>
             subcommand
