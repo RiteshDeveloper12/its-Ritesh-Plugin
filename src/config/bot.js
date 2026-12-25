@@ -24,7 +24,7 @@ export const botConfig = {
     activities: [
       {
         name: "Custom Status", // required by Discord API, not shown in the client
-        state: "👋🏻 Welcome to its, Ritesh Plugin Discord Community.",     // this is what people actually see
+        state: "👋🏻 Welcome to its, Ritesh Plugin Discord Server.",     // this is what people actually see
         type: 4,               // Custom
       },
     ],
