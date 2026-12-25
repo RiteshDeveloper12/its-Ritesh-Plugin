@@ -679,3 +679,6 @@ async function handleChannelDeletion(interaction, triggerChannel, currentConfig,
             `Deletion error: ${error.message}`,
             ErrorTypes.UNKNOWN,
             'An error occurred while removing the channel.'
+        );
+    }
+}
