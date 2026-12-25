@@ -1,7 +1,7 @@
 services:
   bot:
     build: .
-    container_name: titanbot
+    container_name: its, Ritesh Plugin
     restart: unless-stopped
     env_file:
       - .env
