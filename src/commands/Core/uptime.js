@@ -15,7 +15,7 @@ export default {
     // Owner-only permission check
     if (interaction.user.id !== OWNER_ID) {
       return interaction.reply({
-        content: '❌ Only the bot owner can use this command.',
+        content: '<:minecraft_deny:1489547296738906122> Only the bot owner can use this command.',
         flags: MessageFlags.Ephemeral,
       });
     }
